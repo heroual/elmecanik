@@ -1,0 +1,7 @@
+{
+  "name": "ElMekanic: AI Mechanic Assistant",
+  "description": "A futuristic AI mechanic assistant that helps users diagnose car problems using AI, image recognition, and chat-based guidance. Upload a photo of your car issue to get an instant diagnosis and expert help.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
